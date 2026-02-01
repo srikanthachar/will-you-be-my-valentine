@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Valentine 💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <audio id="bgMusic" loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-love.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="container">
+    <div class="card">
+      <div class="icon">🐱💗</div>
+
+      <h1 id="question">Priyanka, will you be my Valentine?</h1>
+
+      <!-- ORIGINAL BUTTONS -->
+      <div class="buttons" id="buttons">
+        <button id="yesBtn">Yes</button>
+        <button id="noBtn">No</button>
+      </div>
+
+      <!-- GASLIGHT MODE BUTTONS (HIDDEN INITIALLY) -->
+      <div class="buttons hidden" id="gaslightButtons">
+        <button id="yesBtn2">Yes</button>
+        <button id="alsoYesBtn">Also Yes</button>
+      </div>
+
+      <!-- CELEBRATION -->
+      <div id="celebration" class="hidden">
+        <h2>YAY! 🎉</h2>
+        <img src="https://tinyurl.com/bdezhdu8">
+      </div>
+
+    </div>
+  </div>
+
+  <canvas id="confetti"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
